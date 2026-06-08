@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:Arial; text-align:center;">
+
+<h2>DOM Manipulation</h2>
+
+<ul id="list">
+    <li>Apple</li>
+</ul>
+
+<button onclick="addItem()">Add</button>
+<button onclick="removeItem()">Remove</button>
+<button onclick="modifyItem()">Modify</button>
+
+<script>
+function addItem() {
+
+    let li = document.createElement("li");
+
+    li.innerHTML = "Mango";
+
+    document.getElementById("list").appendChild(li);
+}
+function removeItem() {
+
+    let list = document.getElementById("list");
+    list.removeChild(list.lastElementChild);
+}
+
+function modifyItem() {
+
+    document.getElementById("list").firstElementChild.innerHTML = "Orange";
+}
+
+</script>
+
+</body>
+</html>

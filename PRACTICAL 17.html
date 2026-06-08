@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center; font-family:Arial;">
+
+<h2>Event Listener Demo</h2>
+
+<button id="btn">Click Me</button>
+<br><br>
+
+<input type="text" id="box" placeholder="Type here">
+
+<script>
+
+let btn = document.getElementById("btn");
+
+function showMsg() {
+    alert("Button Clicked!");
+}
+
+// Add Event
+btn.addEventListener("click", showMsg);
+
+// Remove Event after one click
+btn.addEventListener("click", function() {
+    btn.removeEventListener("click", showMsg);
+});
+
+// Keyboard Event
+document.getElementById("box").addEventListener("keydown", function() {
+    console.log("Key Pressed");
+});
+
+</script>
+
+</body>
+</html>

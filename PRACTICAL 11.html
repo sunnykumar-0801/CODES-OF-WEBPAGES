@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arithmetic Operations</title>
+</head>
+<body>
+
+<h2>Basic Arithmetic Operations</h2>
+
+<input type="number" id="n1" placeholder="First Number">
+<input type="number" id="n2" placeholder="Second Number">
+<br><br>
+<button onclick="calculate('+')">Add</button>
+<button onclick="calculate('-')">Subtract</button>
+<button onclick="calculate('*')">Multiply</button>
+<button onclick="calculate('/')">Divide</button>
+<h3 id="result"></h3>
+<script>
+function calculate(op) {
+    let a = Number(document.getElementById("n1").value);
+    let b = Number(document.getElementById("n2").value);
+    let ans;
+     if(op == '+')
+        ans = a + b;
+
+    else if(op == '-')
+        ans = a - b;
+
+    else if(op == '*')
+        ans = a * b;
+    else
+        ans = a / b;
+    document.getElementById("result").innerHTML = "Result = " + ans;
+}
+</script>
+</body>
+</html>
